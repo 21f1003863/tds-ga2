@@ -25,8 +25,8 @@ dQIDAQAB
 # 4. Q3: 12-Factor Config (Manually merge the variables)
 Q3_PORT = 8000
 Q3_WORKERS = 11
-Q3_DEBUG = False
-Q3_LOG_LEVEL = "info"
+Q3_DEBUG = True
+Q3_LOG_LEVEL = "warning"
 
 # 5. Q5: Analytics (Find the API key in the Q5 instruction tab)
 Q5_API_KEY = "ak_6rt6hnbc3ltvc6qrrmhr9mjk"
