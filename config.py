@@ -7,7 +7,7 @@
 EMAIL = "21f1003863@ds.study.iitm.ac.in"
 
 # 2. Q1: CORS Allowed Origin
-Q1_ALLOWED_ORIGIN = "https://app-xxxxxx.example.com"
+Q1_ALLOWED_ORIGIN = "https://dash-vdr0f0.example.com"
 
 # 3. Q2: OAuth JWKS (Issuer, Audience, and Public Key)
 ISSUER = "https://idp.exam.local"
